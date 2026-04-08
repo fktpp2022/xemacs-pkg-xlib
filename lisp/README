@@ -1,0 +1,7 @@
+README file for xlib.
+
+GNU Emacs notes:
+
+  * does not have plist-remprop<f>
+
+  * xlib-xpm does not work.
